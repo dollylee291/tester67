@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+
+	<html lang="en">
+	
+		<head>
+		
+			
+			
+			<meta charset="utf-8">
+			<meta name="description" content="Template">
+			<meta name="keywords" content="Template, wireframming, header, footer">
+			<meta name="author" content="Dolly Lee">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+			<meta http-equiv="refresh" content="20">
+			
+			<link rel="icon" type="image/png" href="images/favicon.png">
+			
+			<title> Calender</title>
+			
+			<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+			
+			<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+			
+			<style>
+			
+			*{
+					font-family:'Nunito';
+					}
+			
+				header{
+					
+					height:170px;
+					width:100%;
+					font-family:'Nunito', serif;
+					background-color:#D5F7F2;
+					}
+					
+				#top{
+					display:flex;
+					}
+				
+				
+			
+				#logocontainer{
+					height:170px;
+					width:14%;
+					}
+					
+				#wordholder{
+					margin-left:170px;
+					margin-top:-35px;
+					height:150px;
+					width:40%;
+					align-items:center;
+					justify-content:center;
+					font-size:70px;
+					color:#C5BDDB;
+					
+					}
+					
+				#sulo{
+					display:flex;
+					margin:auto;
+					
+					
+					}
+					
+				
+					
+				#sulo, button{
+					cursor:pointer;
+					border-radius:5px;
+					font-size:25px;
+					font-family:'Nunito', serif;
+					background-color:#D5F7F2;
+					color:#C5BDDB;
+					
+					}
+					
+				#one{
+					
+					margin-right:5px;
+					}
+				
+				#sulo2{
+					height:50px;
+					width:150px;
+					}
+					
+				
+				
+				nav{
+					
+					display:flex;
+					justify-content:center;
+					align-items:center;
+					}
+					
+				#button{
+					
+					display:flex;
+					justify-content:center;
+					align-items:center;
+					height:50px;
+					width: 33.3%;
+					background-color:#D5F7F2;
+					border:solid 3px #C5BDDB;
+					cursor:pointer;
+					}
+					
+				
+				#button, a:link{
+					color:#C5BDDB;
+					text-decoration:none;
+					}
+					
+				#button, a:visited{
+					color:#C5BDDB;
+					}
+					
+				#button, a:hover{
+					color:#59A7F6;
+					transition:1.2s;
+					}
+					
+				#space{
+					height:100px;
+					width:100%;
+					}
+					
+				#space2{
+					height:45px;
+					width:100%;
+					}
+					
+				main{
+					height:1100px;
+					width:100%;
+					
+					}
+					
+				#public{
+					height:348px;
+					width:99%;
+					border: dotted 7px #c5bddb;
+					background-color:#eaf9ff;
+					justify-content:center;
+					display:flex;
+					align-items:center;
+					
+					}
+					
+				#events{
+					height:350px;
+					width:100%;
+					color:#c5bddb;
+					font-family:'Nunito', serif;
+					margin-top:25px;
+					}
+					
+				#events table caption{
+					font-size:35px;
+					}
+				#events table td{
+					font-size:24px;
+					}
+					
+				#events table th{
+					font-size:28px;
+					}
+					
+				#rent{
+					display:flex;
+					}
+					
+				#forms{
+					height:525px;
+					width:30%;
+					background-color:#C5BDdB;
+					border-radius:15px;
+					}
+					
+				#calender{
+					height:525px;
+					width:70%;
+					background-color:#EAF9ff;
+					border-radius:15px;
+					font-size:16.5px;
+					}
+					
+				#taken{
+					margin-top:-25px;
+					
+					}
+					
+				#march{
+					margin-top:-40px;
+					color:#d1c0d5;
+					font-family:'Nunito';
+					font-size:30px;
+					margin-top:40px;
+					margin-left:280px;
+					}
+				
+				#firstrow{
+					height:80px;
+					width:100%;
+					display:flex;
+					border-bottom:dotted #badad9 7px;
+					border-top:dotted #badad9 7px;
+					}
+					
+				#first{
+					margin-left:25px;
+					width:13.33%;
+					height:80px;
+					font-size:14px;
+					color:#a19bb9;
+					font-family:'Nunito';
+					border-right:dotted #f3d2fa 7px;
+					}
+					
+				#secondrow{
+					height:80px;
+					width:100%;
+					display:flex;
+					border-bottom:dotted #badad9 7px;
+					}
+					
+				#second{
+					margin-left:25px;
+					width:13.33%;
+					height:80px;
+					font-size:14px;
+					color:#a19bb9;
+					font-family:'Nunito';
+					border-right:dotted #f3d2fa 7px;
+					}
+					
+				#thirdrow{
+					height:80px;
+					width:100%;
+					display:flex;
+					border-bottom:dotted #badad9 7px;
+					}
+					
+				#third{
+					margin-left:25px;
+					width:13.33%;
+					height:80px;
+					color:#a19bb9;
+					font-family:'Nunito';
+					border-right:dotted #f3d2fa 7px;
+					font-size:14px;
+					}
+					
+				#fourthrow{
+					height:80px;
+					width:100%;
+					display:flex;
+					border-bottom:dotted #badad9 7px;
+					}
+					
+				#fourth{
+					margin-left:25px;
+					width:13.33%;
+					height:80px;
+					color:#a19bb9;
+					font-family:'Nunito';
+					border-right:dotted #f3d2fa 7px;
+					font-size:14px;
+					}
+					
+				#fifthrow{
+					height:80px;
+					width:100%;
+					display:flex;
+					border-bottom:dotted #badad9 7px;
+					}
+					
+				#fifth{
+					margin-left:25px;
+					width:13.33%;
+					height:80px;
+					color:#a19bb9;
+					font-family:'Nunito';
+					border-right:dotted #f3d2fa 7px;
+					font-size:14px;
+					}
+					
+				#forms{
+					color:white;
+					font-size:25px;
+					font-family:'Nunito';
+					}
+					
+				
+					
+				#jssoicanmargin{
+					margin-left:10px;
+					}
+					
+				#button2 input{
+					font-size:15px;
+					color:white;
+					width:70px;
+					height:35px;
+					background-color:white;
+					color:#f3d2fa;
+					border-radius:5px;
+					border:none;
+					
+				}
+				
+					
+				#word{
+					margin-top:55px;
+					}
+					
+				#footer{
+					height:180px;
+					width:100%;
+					background-color:#D5F7F2;
+					display:flex;
+					}
+					
+				#legalterms{
+					margin-left:75px;
+					
+					font-size:20px;
+					font-family:'Source Sans 3', serif;
+					color:#C5BDDB;
+					}
+					
+				#legalterms2{
+					
+					margin-left:30px;
+					font-size:20px;
+					font-family:'Source Sans 3', serif;
+					color:#C5BDDB;
+					}
+				
+				
+				#contactusbutton{
+					margin-top:40px;
+					margin-left:-60px;
+					
+					}
+					
+				#socialicons{
+					height:100px;
+					width:40%;
+					display:flex;
+					}
+					
+				#icon1{
+					height:100px;
+					width:6.67%;
+					margin-top:40px;
+					margin-left:2px;
+					}
+					
+				#icon2{
+					height:100px;
+					width:6.67%;
+					margin-top:40px;
+					margin-left:64px;
+					}
+					
+				#icon3{
+					height:100px;
+					width:6.67%;
+					margin-top:40px;
+					margin-left:60px;
+					
+					}
+				
+				#icon4{
+					
+					width:6.67%;
+					margin-top:42px;
+					margin-left:63px;
+					
+					}
+					
+				#icon5{
+					
+					height:110px;
+					width:6.67%;
+					margin-top:47px;
+					margin-left:60px;
+					}
+					
+				#icon6{
+					height:110px;
+					width:6.67%;
+					margin-top:48px;
+					margin-left:60px;
+					}
+				
+					
+					
+					
+				
+				
+					
+			
+			
+			
+			
+			</style>
+			
+		</head>
+		
+		<body>
+		
+			<header>
+			
+				<section id="top">
+			
+					<div id="logocontainer">
+				
+						<a href="index.html"><img src="images/TBlogonoword.png" height="100%" width="96%"></a>
+						
+					</div>
+					
+					<div id="wordholder">
+					
+						<p> ARCTIC TREATS</p>
+						
+					</div>
+					
+					
+					
+					
+					<section id="sulo">
+					
+						<section id="one">
+					
+						<div id="signupbutton">
+						
+							<a href="signup.html"><button id="sulo2" style="border: solid 2px #BBDEFB;"> Sign Up</button>
+							
+						</div>
+						
+						</section>
+						
+						
+						
+						<div id="loginbutton">
+						
+							<a href="loginbutton"><button id="sulo2" style="border: solid 2px #BBDEFB;"> Log In </button>
+							
+						</div>
+						
+					
+						
+					</section>
+					
+				</section>
+				
+				
+				
+					
+				
+				
+					
+					<div id="navigation">
+					
+						<nav>
+						
+						
+							<section id="button">
+					
+								<a class="navlinks" href="menu.html"> MENU </a>
+								
+							</section>
+							
+							<section id="button">
+							
+								<a class="navlinks" href="calender.html"> CALENDER</a>
+								
+							</section>
+								
+							<section id="button">
+							
+								<a class="navlinks" href="contactus.html"> CONTACT US</a>
+								
+							</section>
+								
+							
+							
+						</nav>
+					
+					</div>
+					
+			</header>
+			
+		<main>
+		
+			<section id="space">
+			
+			</section>
+		
+		
+			<section id="public">
+			
+				<div id="events">
+				
+					<center><table border="1" height="250px" width="1275px">
+					
+						<caption> Public Events!</caption>
+						
+							<tr>
+								<th>Location</th>
+								<th>Date</th>
+								<th>Time</th>
+							</tr>
+							
+							<tr>
+								<td> Weston Regional Park, Weston, FL, 33327</td>
+								<td>March 21st</td>
+								<td>11am-6pm</td>
+							</tr>
+							
+							<tr>
+								<td>Vista Park Playground, Weston, FL, 33332</td>
+								<td>April 24th</td>
+								<td>4pm-8pm</td>
+							</tr>
+							
+							<tr>
+								<td>Vista View Park, Davie, FL, 33330</td>
+								<td>May 30th</td>
+								<td>12pm-7pm</td>
+							</tr>
+							
+					</table></center>
+					
+				</div>
+				
+			</section>
+			
+			<section id="space2">
+			
+			</section>
+			
+			<section id="rent">
+			
+				
+			
+				<div id="forms">
+				
+					<div id="jssoicanmargin">
+				
+					<form>
+							<p> Rent an Arctic Treats Truck for a day!</p>
+								<input type="text" placeholder="First Name" required="required">
+								<br><br>
+								<input type="text" placeholder="Last Name" required="required">
+								<br><br>
+								<input type="text" placeholder="E-Mail" required="required">
+								<br><br>
+								<input type="text" placeholder="Login" required="required">
+								<br><br>
+								<input type="password" placeholder="Password" required="required">
+								<br> <div style="margin-top:10px;">
+								<label for="myDate" style="margin-top:10px;"> Choose a date:</label>
+								<input type="date" name="myDate" id="myDate">
+								</div>
+								
+								
+								<div id="button2">
+								<input type="submit">
+								<input type="reset">
+								</div>
+								
+					</form>
+					
+					</div>
+					
+				</div>
+				
+				<div id="calender">
+				
+				<div id="taken">
+				
+				<div id="march">
+				
+					<p>AVAILABLE DAYS IN MARCH!</p>
+				
+				</div>
+				
+					<div id="firstrow">
+					
+						<div id="first">
+						
+							<p>1</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+						<div id="first">
+						
+							<p>2</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+						<div id="first">
+						
+							<p>3</p>
+							
+							<p> FREE(12PM-3PM)</p>
+							
+						</div>
+						
+						<div id="first">
+						
+							<p>4</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+						<div id="first">
+						
+							<p>5</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="first">
+						
+							<p>6</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+					</div>
+					
+					<div id="secondrow">
+					
+						<div id="second">
+						
+							<p>7</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+						<div id="second">
+						
+							<p>8</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="second">
+						
+							<p>9</p>
+							
+							<p> FREE(12PM-4PM)</p>
+							
+						</div>
+						
+						<div id="second">
+						
+							<p>10</p>
+							
+							<p> FREE(2PM-4PM)</p>
+							
+						</div>
+						
+						<div id="second">
+						
+							<p>11</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="second">
+						
+							<p>12</p>
+							
+							<p>X</p>
+							
+						</div>
+						
+					</div>
+					
+					<div id="thirdrow">
+					
+						<div id="third">
+						
+							<p>13</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="third">
+						
+							<p>14</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="third">
+						
+							<p>15</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="third">
+						
+							<p>16</p>
+							
+							<p> FREE(12PM-4PM)</p>
+							
+						</div>
+						
+						<div id="third">
+						
+							<p>17</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="third">
+						
+							<p>18</p>
+							
+							<p>FREE(FULL DAY)</p>
+							
+						</div>
+						
+					</div>
+					
+					<div id="fourthrow">
+					
+						<div id="fourth">
+						
+							<p>19</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+						<div id="fourth">
+						
+							<p>20</p>
+							
+							<p>FREE(FULL DAY) </p>
+							
+						</div>
+						
+						<div id="fourth">
+						
+							<p>21</p>
+							
+							<p> PUBLIC EVENT!!</p>
+							
+						</div>
+						
+						<div id="fourth">
+						
+							<p>22</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="fourth">
+						
+							<p>23</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="fourth">
+						
+							<p>24</p>
+							
+							<p>FREE(FULL DAY)</p>
+							
+						</div>
+						
+					</div>
+					
+					<div id="fifthrow">
+					
+						<div id="fifth">
+						
+							<p>25</p>
+							
+							<p> FREE(FULL DAY)</p>
+							
+						</div>
+						
+						<div id="fifth">
+						
+							<p>26</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="fifth">
+						
+							<p>27</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="fifth">
+						
+							<p>28</p>
+							
+							<p> FREE(12PM-4PM)</p>
+							
+						</div>
+						
+						<div id="fifth">
+						
+							<p>29</p>
+							
+							<p> X</p>
+							
+						</div>
+						
+						<div id="fifth">
+						
+							<p>30</p>
+							
+							<p>FREE(FULL DAY)</p>
+							
+						</div>
+						
+					</div>
+					
+				</div>
+					
+				</div>
+					
+					
+					
+							
+					
+					
+					
+					
+				
+					
+					
+				</div>
+				
+			</section>
+								
+								
+								
+				
+					
+			
+		</main>
+		
+		<footer>
+		
+			<section id="footer">
+			
+				<section id="socialicons">
+			
+				
+					<div id="icon1">
+						
+						<a href="https://www.facebook.com"><img src="images/TBfacebook.png" height="100px" width="105px"></a>
+						
+					</div>
+					
+					<div id="icon2">
+					
+						<a href="https://www.instagram.com"><img src="images/TBinstalogo.png" height="100px" width="100px"></a>
+						
+					</div>
+					
+					<div id="icon3">
+						
+						<a href="https://www.snapchat.com"><img src="images/TBsnaplogo.png" height="110px" width="105px"></a>
+						
+					</div>
+					
+					<div id="icon4">
+					
+						<a href="https://www.tiktok.com"><img src="images/TBnewttlogo.png" height="100px" width="100px"></a>
+						
+					</div>
+					
+					<div id="icon5">
+					
+						<a href="https://www.x.com"><img src="images/TBxlogo.png" height="100px" width="100px"></a>
+						
+					</div>
+					
+					<div id="icon6">
+					
+						<a href="https://www.youtube.com"><img src="images/TBytlogo.png" height="100px" width="100px"></a>
+						
+					</div>
+					
+			
+			
+			
+			</section>
+				
+						<section id="legalterms">
+			
+				<p>Privacy Notice</p>
+				
+				<p>Consumer Health Privacy Notice</p>
+				
+				<p>Terms of Use</p>
+				
+				
+			</section>
+			
+			<section id="legalterms2">
+			
+				<p>Do Not Sell or Share My Personal Information</p>
+				
+				<p>FL Supply Chain Act</p>
+				
+				<p>Cookie Prefrences</p>
+				
+			</section>
+			
+			<section id="contactusbutton">
+			
+				<a href="contactus.html"><button id="contactusbutton" style="border: solid 2px #BBDEFB;"> Contact Us!</button></a>
+				
+		</section>
+				
+				
+			
+
+		
+			
+		
+		
+					
+					
+					
+					
+		
+					
+			
+				
